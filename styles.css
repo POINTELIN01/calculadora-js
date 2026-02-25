@@ -1,0 +1,67 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.calculadora {
+    background: black;
+    padding: 20px;
+    border-radius: 40px;
+    width: 280px;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    font-weight: 400;
+}
+
+#pantalla {
+    width: 100%;
+    height: 80px;
+    font-size: 40px;
+    text-align: right;
+    border: none;
+    outline: none;
+    background: black;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+button {
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.numero {
+    background: #333;
+    color: white;
+}
+
+.operador {
+    background: #ff9500;
+    color: white;
+}
+
+.funcion {
+    background: #a5a5a5;
+    color: black;
+}
+
+button:hover {
+    opacity: 0.8;
+}
